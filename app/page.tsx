@@ -31,10 +31,10 @@ export default function HomePage() {
               asChild
               className="shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all"
             >
-              <Link href="/auth/sign-up">Get Started Free</Link>
+              <Link href="/assessment">Start Assessment Now</Link>
             </Button>
             <Button size="lg" variant="outline" asChild className="border-2 hover:bg-muted/50 bg-transparent">
-              <Link href="/auth/login">Sign In</Link>
+              <Link href="/auth/sign-up">Create Account</Link>
             </Button>
           </div>
         </div>
@@ -190,7 +190,7 @@ export default function HomePage() {
             asChild
             className="shadow-xl hover:shadow-2xl transition-all text-lg px-8 py-6"
           >
-            <Link href="/auth/sign-up">Create Free Account</Link>
+            <Link href="/assessment">Start Your Assessment</Link>
           </Button>
         </div>
       </div>
